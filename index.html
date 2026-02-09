@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy Valentine Purity ❤️</title>
+
+  <style>
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: 'Georgia', 'Segoe UI', serif;
+      background: linear-gradient(to bottom, #ff9a9e, #fad0c4);
+      color: #7a0c2e;
+      text-align: center;
+      overflow-x: hidden;
+    }
+
+    section {
+      padding: 70px 20px;
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+    }
+
+    .floating-hearts span {
+      position: absolute;
+      animation: float 10s linear infinite;
+      opacity: 0.6;
+    }
+
+    @keyframes float {
+      0% { transform: translateY(100vh); opacity: 0; }
+      50% { opacity: 0.8; }
+      100% { transform: translateY(-10vh); opacity: 0; }
+    }
+
+    /* HERO */
+    .hero {
+      background: linear-gradient(to bottom, #ffd1dc, #ff9eb5);
+    }
+
+    .hero h1 {
+      font-size: 3rem;
+      margin-bottom: 15px;
+    }
+
+    .hero p {
+      font-size: 1.3rem;
+      font-style: italic;
+    }
+
+    /* PHOTO SECTION */
+    .photo-field {
+      position: relative;
+      width: 100%;
+      height: 80vh;
+      margin-top: 40px;
+    }
+
+    .float-photo {
+      position: absolute;
+      width: 180px;
+      border-radius: 22px;
+      box-shadow: 0 0 25px rgba(255, 60, 120, 0.6);
+      opacity: 0;
+      animation: fadeFloat 21s infinite, heartbeat 4s ease-in-out infinite;
+    }
+
+    .p1 { top: 10%; left: 15%; animation-delay: 0s; }
+    .p2 { top: 30%; left: 60%; animation-delay: 3s; }
+    .p3 { top: 55%; left: 25%; animation-delay: 6s; }
+    .p4 { top: 15%; left: 70%; animation-delay: 9s; }
+    .p5 { top: 65%; left: 55%; animation-delay: 12s; }
+    .p6 { top: 40%; left: 10%; animation-delay: 15s; }
+    .p7 { top: 5%; left: 40%; animation-delay: 18s; }
+
+    @keyframes fadeFloat {
+      0% { opacity: 0; transform: scale(0.9); }
+      10% { opacity: 1; transform: scale(1); }
+      30% { opacity: 1; }
+      40% { opacity: 0; transform: scale(1.05); }
+      100% { opacity: 0; }
+    }
+
+    @keyframes heartbeat {
+      0% { transform: scale(1); }
+      25% { transform: scale(1.03); }
+      50% { transform: scale(1); }
+      75% { transform: scale(1.03); }
+      100% { transform: scale(1); }
+    }
+
+    /* LOVE LETTER & CARDS */
+    .card {
+      background: rgba(255,255,255,0.25);
+      padding: 30px;
+      border-radius: 25px;
+      max-width: 750px;
+      margin: 25px auto;
+      border: 2px solid rgba(255,255,255,0.6);
+      box-shadow: 0 20px 50px rgba(0,0,0,0.25);
+      backdrop-filter: blur(6px);
+      text-align: center;
+    }
+
+    /* WHY I LOVE YOU POINTS */
+   .love-point {
+  margin: 15px 0;
+  padding: 20px;
+  border-radius: 20px;
+  border: 2px solid rgba(255, 100, 150, 0.8);
+  box-shadow: 0 0 20px rgba(255, 60, 120, 0.5);
+  background: rgba(255, 255, 255, 0.2);
+  animation: glow 2s ease-in-out infinite alternate, floatUpDown 8s ease-in-out infinite;
+}
+
+@keyframes floatUpDown {
+  0% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+  100% { transform: translateY(0); }
+}
+
+@keyframes glow {
+  0% { box-shadow: 0 0 10px rgba(255, 60, 120, 0.5); }
+  100% { box-shadow: 0 0 25px rgba(255, 60, 120, 1); }
+}
+#floating-date {
+  position: fixed;
+  bottom: -30px;
+  left: 50%; /* center horizontally */
+  transform: translateX(-50%);
+  font-size: 2rem;
+  color: #ff3c78;
+  opacity: 0.8;
+  animation: floatDate 8s linear infinite;
+  text-shadow: 0 0 10px #ff3c78, 0 0 20px #ff6ca3;
+}
+
+@keyframes floatDate {
+  0% { transform: translateX(-50%) translateY(0); opacity: 0; }
+  10% { opacity: 1; }
+  100% { transform: translateX(-50%) translateY(-120vh); opacity: 0; }
+}
+
+
+    /* FINAL MESSAGE */
+    .final h2 {
+      font-size: 2.5rem;
+      margin-bottom: 10px;
+    }
+
+    .final p {
+      font-size: 1.2rem;
+      font-style: italic;
+    }
+
+    .valentine-question {
+      font-size: 1.6rem;
+      font-weight: bold;
+      color: #ff3c78;
+      text-shadow: 0 0 10px #ff3c78, 0 0 20px #ff6ca3, 0 0 30px #ff7da8;
+      animation: pulse 1.8s infinite;
+      display: inline-block;
+      margin-top: 15px;
+    }
+
+    @keyframes pulse {
+      0% { transform: scale(1); }
+      50% { transform: scale(1.1); }
+      100% { transform: scale(1); }
+    }
+
+    footer {
+      margin-top: 30px;
+      font-size: 0.9rem;
+      opacity: 0.8;
+      text-align: center;
+    }
+
+    /* MOBILE */
+    @media (max-width: 768px) {
+      .photo-field { height: 100vh; }
+      .float-photo { width: 140px; }
+      .p1 { top: 5%; left: 10%; }
+      .p2 { top: 25%; left: 55%; }
+      .p3 { top: 50%; left: 15%; }
+      .p4 { top: 10%; left: 60%; }
+      .p5 { top: 65%; left: 50%; }
+      .p6 { top: 35%; left: 5%; }
+      .p7 { top: 2%; left: 35%; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Background Music -->
+  <audio id="bg-music" autoplay loop>
+    <source src="love-music.mp3" type="audio/mpeg">
+  </audio>
+
+  <script>
+    document.addEventListener('click', () => {
+      const music = document.getElementById('bg-music');
+      music.volume = 0.2;
+      music.play();
+    }, { once: true });
+
+    // Floating emojis
+    const emojis = ['❤️','💖','💕','💋','🌹'];
+    setInterval(() => {
+      const span = document.createElement('span');
+      span.textContent = emojis[Math.floor(Math.random()*emojis.length)];
+      span.style.position = 'fixed';
+      span.style.left = Math.random()*100 + 'vw';
+      span.style.bottom = '-30px';
+      span.style.fontSize = (Math.random()*20 + 20) + 'px';
+      span.style.animation = 'floatUp 8s linear forwards';
+      document.body.appendChild(span);
+      setTimeout(() => span.remove(), 8000);
+    }, 500);
+  </script>
+
+  <style>
+    @keyframes floatUp {
+      from { transform: translateY(0); opacity: 0; }
+      20% { opacity: 1; }
+      to { transform: translateY(-120vh); opacity: 0; }
+    }
+  </style>
+
+  <!-- HERO SECTION -->
+  <section class="hero">
+    <div class="floating-hearts">
+      <span style="left:10%">❤️</span>
+      <span style="left:30%">💖</span>
+      <span style="left:50%">💕</span>
+      <span style="left:70%">💋</span>
+      <span style="left:90%">🌹</span>
+      <span id="floating-date">7th June 2022 🌹</span>
+
+    </div>
+    <h1>Happy Valentine’s Day, My Love Purity ❤️</h1>
+    <p>You are my heart, my happiness, and my forever 💕</p>
+  </section>
+
+  <!-- PHOTO SECTION -->
+  <section>
+    <h2>Memories 💞</h2>
+    <div class="photo-field">
+      <img src="photo1.jpg" class="float-photo p1" />
+      <img src="photo2.jpg" class="float-photo p2" />
+      <img src="photo3.jpg" class="float-photo p3" />
+      <img src="photo4.jpg" class="float-photo p4" />
+      <img src="photo5.jpg" class="float-photo p5" />
+      <img src="photo6.jpg" class="float-photo p6" />
+      <img src="photo7.jpg" class="float-photo p7" />
+    </div>
+  </section>
+
+  <!-- LOVE LETTER SECTION -->
+  <section>
+    <h2>My Letter to You 💌</h2>
+    <div class="card">
+      <p>
+        My dearest Purity ❤️,<br><br>
+        From the very first day our paths crossed, something inside me changed forever. I didn’t just meet a girl, I met a feeling, a peace, a warmth I had never known before. From that day, my heart started learning a new language… your name. 💕<br><br>
+        Being with you makes the world feel lighter. When I’m with you, I feel calm, safe, understood, and truly myself. You make ordinary moments feel special and simple days feel unforgettable. 🌹<br><br>
+        I thank you for loving me, for choosing me, for standing by me, and for being exactly who you are. Thank you for your patience, your kindness, your laughter, and your beautiful heart. I am grateful for you every single day. 💖<br><br>
+        Since the day we met, my love for you has only grown deeper, stronger, and more meaningful. You are not just my girlfriend , you are my happiness, my comfort, my inspiration, and my forever. 💍
+      </p>
+    </div>
+  </section>
+
+  <!-- WHY I LOVE YOU -->
+  <section>
+    <h2>Why I Love You ❤️</h2>
+    <div class="card">
+      <p class="love-point">❤️ I love you because your smile heals parts of me I never knew were broken.</p>
+      <p class="love-point">💖 I love you because you make me feel loved, valued, and enough.</p>
+      <p class="love-point">💕 I love you because your presence alone brings me peace.</p>
+      <p class="love-point">🌹 I love you because your heart is pure, kind, and beautiful.</p>
+      <p class="love-point">💋 I love you because you believe in me even when I doubt myself.</p>
+      <p class="love-point">❤️ I love you because life feels brighter, warmer, and better with you in it.</p>
+    </div>
+  </section>
+
+  <!-- THANK YOU SECTION -->
+  <section>
+    <h2>Thank You, My Love 🙏❤️</h2>
+    <div class="card">
+      <p>
+        Thank you for every moment, every smile, every hug, and every memory we share. Thank you for loving me the way you do and for being my safe place. I don’t take your love for granted, I cherish it deeply. 💕
+      </p>
+    </div>
+  </section>
+
+  <!-- FINAL LOVE MESSAGE -->
+  <section class="final">
+    <h2>I Love You Always, Purity ❤️</h2>
+    <p>From the day we met, to this moment, and for all the days to come, my heart is yours, now and forever 💖🌹</p>
+    <div class="valentine-question">Will you be my Valentine, Purity? 💖🌹</div>
+    <footer>
+      Made with endless love ❤️ by the one who will always choose you,,YOUR LOVELY MAN,,OKELLO
+    </footer>
+  </section>
+
+</body>
+</html>
